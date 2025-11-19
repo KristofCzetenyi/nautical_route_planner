@@ -1,0 +1,25 @@
+{
+  "name": "nautical-route-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npx -p @angular/cli ng serve --open --port 4200",
+    "build": "npx -p @angular/cli ng build"
+  },
+  "dependencies": {
+    "@angular/animations": "^16.0.0",
+    "@angular/common": "^16.0.0",
+    "@angular/compiler": "^16.0.0",
+    "@angular/core": "^16.0.0",
+    "@angular/forms": "^16.0.0",
+    "@angular/platform-browser": "^16.0.0",
+    "@angular/platform-browser-dynamic": "^16.0.0",
+    "rxjs": "^7.8.0",
+    "zone.js": "^0.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.0",
+    "@angular/cli": "^16.0.0",
+    "@angular-devkit/build-angular": "^16.0.0"
+  }
+}

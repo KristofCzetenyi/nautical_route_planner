@@ -1,0 +1,21 @@
+<div class="container">
+  <h1>Nautical Route Planner — Distance & Bearing</h1>
+
+  <label>Input A (lat,lon or POI name)</label>
+  <input type="text" [(ngModel)]="inputA" placeholder="e.g. 52.5200,13.4050 or 'Berlin Hauptbahnhof'" />
+
+  <label>Input B (lat,lon or POI name)</label>
+  <input type="text" [(ngModel)]="inputB" placeholder="e.g. 48.8566,2.3522 or 'Eiffel Tower'" />
+
+  <button (click)="calculate()" [disabled]="loading">Calculate</button>
+
+  <div *ngIf="loading" class="result">Calculating…</div>
+  <div *ngIf="error" class="result">Error: {{error}}</div>
+
+  <div *ngIf="result" class="result">
+    <div><strong>Distance:</strong> {{result.displayDistanceNm}} NM — {{result.displayDistanceKm}} km</div>
+    <div><strong>Bearing (deg):</strong> {{result.displayBearing}}</div>
+    <div><strong>Point A:</strong> {{result.pointA.lat}}, {{result.pointA.lon}}</div>
+    <div><strong>Point B:</strong> {{result.pointB.lat}}, {{result.pointB.lon}}</div>
+  </div>
+</div>

@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NauticalRouteApi", "backend\NauticalRouteApi.csproj", "{B1A2C3D4-E5F6-47A8-9012-3456789ABCDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrontendBuild", "frontend\FrontendBuild.csproj", "{C0F1E2D3-A4B5-46C7-89DE-0123456789AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Launcher", "tools\Launcher\Launcher.csproj", "{D111E222-F333-44A5-8B9C-0ABCDE123456}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {B1A2C3D4-E5F6-47A8-9012-3456789ABCDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {B1A2C3D4-E5F6-47A8-9012-3456789ABCDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {B1A2C3D4-E5F6-47A8-9012-3456789ABCDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {B1A2C3D4-E5F6-47A8-9012-3456789ABCDE}.Release|Any CPU.Build.0 = Release|Any CPU
+        {C0F1E2D3-A4B5-46C7-89DE-0123456789AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {C0F1E2D3-A4B5-46C7-89DE-0123456789AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {C0F1E2D3-A4B5-46C7-89DE-0123456789AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {C0F1E2D3-A4B5-46C7-89DE-0123456789AB}.Release|Any CPU.Build.0 = Release|Any CPU
+        {D111E222-F333-44A5-8B9C-0ABCDE123456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {D111E222-F333-44A5-8B9C-0ABCDE123456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {D111E222-F333-44A5-8B9C-0ABCDE123456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {D111E222-F333-44A5-8B9C-0ABCDE123456}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+
+.container {
+  max-width: 720px;
+}
+
+label { display:block; margin-top:12px; }
+input[type="text"] { width:100%; padding:8px; box-sizing:border-box; }
+button { margin-top:12px; padding:8px 12px; }
+
+.result { margin-top:16px; padding:10px; background:#f6f6f6; border-radius:4px; }
